@@ -412,9 +412,14 @@ def audited_license_metadata(sources, license_dir):
     ofl, notices = [(license_dir / name).read_text(encoding="utf-8").strip() for name in NOTICE_FILES]
     ofl_header = ofl.split("\n\nThis Font Software is licensed", 1)[0]
     credits = [line for line in notices.splitlines() if line.startswith(("Copyright ", "Attribution: "))]
+    mit_scope = "The MIT terms in the Hack notice below also apply to the MIT-licensed components listed above."
+    upstream_licenses = [
+        (license_dir / "upstream" / name).read_text(encoding="utf-8").strip()
+        for name in ("Hack.txt", "Material-Design-Icons.txt", "Apache-2.0.txt", "Font-Logos.txt")
+    ]
     return {
         0: "\n".join(dict.fromkeys((*ofl_header.splitlines(), *credits))),
-        13: f"{ofl}\n\n{notices}",
+        13: "\n\n".join((ofl, notices, mit_scope, *upstream_licenses)),
         14: OFL_URL,
     }
 
