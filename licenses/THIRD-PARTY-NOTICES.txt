@@ -1,0 +1,137 @@
+LotionWenKai third-party notices
+
+This release uses Lotion 1.012 (eca92f34), LXGW WenKai v1.530, and
+SymbolsNerdFontMono-Regular.ttf from Nerd Fonts Symbols Only v3.5.1.
+The combined font is distributed under the SIL Open Font License 1.1
+in OFL.txt. The original material listed below retains its upstream
+copyright, attribution, and license terms. The source licenses and
+permissions for that material continue to apply independently.
+
+Lotion and LXGW WenKai (including Klee)
+The font copyright, Reserved Font Names, and LXGW's additional
+permission appear in OFL.txt. Lotion provides the Latin base and
+shaping tables. The modification adds a long-arrow ligature, merges
+WenKai glyphs, and adjusts glyph placement and advance widths.
+https://gitlab.com/nefertiti/lotion-dist/-/blob/eca92f34baf5ad7535602ac640bb9d45d0a2db07/LICENSE
+https://github.com/lxgw/LxgwWenKai/blob/v1.530/OFL.txt
+https://github.com/fontworks-fonts/Klee/blob/master/OFL.txt
+
+Nerd Fonts Symbols Only v3.5.1
+Copyright (c) 2014 Ryan L McIntyre
+Copyright (c) 2016, Ryan McIntyre
+LotionWenKai includes 10,624 symbol code points from this release.
+The build copies their outlines, scales and repositions them, and
+changes their advance widths and glyph names. It also scales the
+Powerline separators to fit the line height.
+Nerd Fonts' MIT notice from the release is in licenses/Nerd-Fonts-MIT.txt.
+The upstream glyph index and the licenses for the 14 included sets
+are listed below.
+https://github.com/ryanoasis/nerd-fonts/releases/tag/v3.5.1
+https://github.com/ryanoasis/nerd-fonts/blob/v3.5.1/src/glyphs/README.md
+
+Codicons 0.0.45 (540 code points)
+Attribution: Microsoft and the Codicons contributors.
+Licensed under CC BY 4.0.
+See licenses/CC-BY-4.0.txt.
+https://github.com/microsoft/vscode-codicons
+https://github.com/ryanoasis/nerd-fonts/blob/v3.5.1/src/glyphs/codicons/LICENSE.txt
+
+Devicon 2.17.0 (601 code points)
+Copyright (c) 2015 konpa
+Nerd Fonts builds a custom font from the Devicon SVG artwork under
+the MIT License. See licenses/Devicon.txt.
+https://github.com/devicons/devicon/blob/v2.17.0/LICENSE
+
+Hack 3.003 extra glyphs (18 code points)
+Copyright (c) 2018 Source Foundry Authors
+Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is a trademark of Bitstream, Inc.
+The extra glyph source contains the Hack and Bitstream Vera notices.
+The Hack work uses MIT, DejaVu work was dedicated to the public
+domain, and Bitstream Vera has its own license. Keep all notices in
+licenses/Hack.txt.
+https://github.com/ryanoasis/nerd-fonts/blob/v3.5.1/src/glyphs/extraglyphs.sfd
+https://github.com/source-foundry/Hack/blob/v3.003/LICENSE.md
+
+Font Awesome Free (1,476 code points)
+Copyright (c) 2022 Fonticons, Inc. (https://fontawesome.com)
+Copyright (c) 2023 Fonticons, Inc. (https://fontawesome.com)
+Copyright (c) 2026 Fonticons, Inc. (https://fontawesome.com)
+Nerd Fonts generated FontAwesome.otf from Font Awesome Free 6.5.1
+SVG artwork with the 7.3.1 solid volume icon added. The SVG artwork
+uses CC BY 4.0. The original release notices, including Font Awesome's
+font license and Reserved Font Name, are in licenses/Font-Awesome-6.5.1.txt
+and licenses/Font-Awesome-7.3.1.txt. The notice accompanying the Nerd Fonts
+input font is in licenses/Font-Awesome-Nerd-Fonts.txt.
+https://github.com/ryanoasis/nerd-fonts/blob/v3.5.1/src/glyphs/font-awesome/README.md
+https://fontawesome.com/license/free
+
+The original Codicons and Font Awesome icon artwork, including its
+technical conversion, scaling, and positioning in this font, remains
+available to recipients under CC BY 4.0. Recipients may extract and
+reuse that material under CC BY 4.0 independently of the OFL terms
+applicable to the combined font.
+https://creativecommons.org/licenses/by/4.0/
+
+Font Awesome Extension 0.0.3 (170 code points)
+Copyright (c) 2017 André Luiz Gava
+MIT License. See licenses/Font-Awesome-Extension.txt.
+https://github.com/AndreLZGava/font-awesome-extension/blob/master/LICENCE
+
+Font Logos 1.3.0 (134 code points)
+Attribution: Lukas W and the Font Logos contributors.
+The upstream font is released under the Unlicense. See licenses/Font-Logos.txt.
+https://github.com/lukas-w/font-logos/blob/v1.3.0/LICENSE
+
+Material Design Icons desktop font (6,896 code points)
+Attribution: Pictogrammers contributors and Google Material Design.
+Nerd Fonts fetched the desktop font on 6 October 2022 and corrected
+U+F1522. The desktop font is distributed under Apache License 2.0.
+Individual icons retain the terms identified in the upstream notice.
+See licenses/Material-Design-Icons.txt and licenses/Apache-2.0.txt.
+https://github.com/ryanoasis/nerd-fonts/blob/v3.5.1/src/glyphs/materialdesign/README.md
+https://pictogrammers.com/docs/general/license/
+https://github.com/google/material-design-icons
+
+Octicons 18.3.0 (310 code points)
+Copyright (c) 2023 GitHub Inc.
+MIT License. See licenses/Octicons.txt.
+https://github.com/ryanoasis/nerd-fonts/blob/v3.5.1/src/glyphs/octicons/LICENSE
+
+Seti UI 0.8.1 and Nerd Fonts original icons (194 code points)
+Copyright (c) 2014 Jesse Weed
+Nerd Fonts generated the source font from the Seti-derived and original
+SVGs. See licenses/Seti-UI.txt and licenses/Nerd-Fonts-MIT.txt.
+https://github.com/jesseweed/seti-ui/blob/v0.8.1/LICENSE.md
+https://github.com/ryanoasis/nerd-fonts/blob/v3.5.1/src/svgs/README.md
+
+Pomicons 1.001 (11 code points)
+Copyright (c) 2021, Gabriele Lana gabriele.lana@gmail.com
+SIL OFL 1.1 with Reserved Font Name Pomicons. The notice is in OFL.txt.
+https://github.com/ryanoasis/nerd-fonts/blob/v3.5.1/src/glyphs/pomicons/LICENSE
+
+Powerline Extra Symbols 1.200 (34 code points)
+Copyright (c) 2016 Ryan L McIntyre
+MIT License. See licenses/Powerline-Extra.txt.
+https://github.com/ryanoasis/nerd-fonts/blob/v3.5.1/src/glyphs/powerline-extra/LICENSE
+
+Powerline Symbols 1.000 (7 code points)
+Copyright 2013 Kim Silkebækken and other contributors
+MIT License. See licenses/Powerline-Symbols.txt.
+https://github.com/ryanoasis/nerd-fonts/blob/v3.5.1/src/glyphs/powerline-symbols/LICENSE.txt
+
+IEC Power Symbols (5 code points)
+Copyright (c) 2013 Joe Loughry
+The IEC symbols Unicode font is distributed under the MIT License.
+See licenses/IEC-Power-Symbols.txt.
+https://github.com/jloughry/Unicode/blob/master/LICENSE.txt
+
+Weather Icons 2.0.10 (228 code points)
+Font by Erik Flowers and Lukas Bischoff (v1 art), under SIL OFL 1.1.
+The upstream font metadata credits both designers. OFL.txt includes
+their attribution. The separate MIT license for code and CC BY 3.0
+license for documentation apply to those upstream files.
+https://github.com/erikflowers/weather-icons/blob/2.0.10/README.md#licensing
+
+Product names and brand logos in the icon sets may be trademarks of
+their respective owners. Their presence identifies the represented
+products and does not imply endorsement or a trademark license.
